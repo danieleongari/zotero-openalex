@@ -1,5 +1,16 @@
 # Changelog
 
+## [11.0.0](https://github.com/danieleongari/zotero-openalex/compare/v10.0.1...v11.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* support Zotero 11 ([#49](https://github.com/danieleongari/zotero-openalex/issues/49))
+
+### Bug Fixes
+
+* support Zotero 11 ([#49](https://github.com/danieleongari/zotero-openalex/issues/49)) ([0af5636](https://github.com/danieleongari/zotero-openalex/commit/0af5636c9212aa711c396f4fed4b00bde6afd522))
+
 ## [10.0.1](https://github.com/danieleongari/zotero-openalex/compare/v10.0.0...v10.0.1) (2026-08-17)
 
 
