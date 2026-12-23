@@ -1,5 +1,7 @@
 # Zotero OpenAlex
 
+[![Zotero Plugins grade](https://zoteroplugins.org/badge/zotero-openalex.svg)](https://zoteroplugins.org/p/zotero-openalex)
+
 Zotero OpenAlex is a Zotero plugin that fetches OpenAlex metadata for your items and keeps citation data up to date.
 
 <img src="docs/assets/snapshot_low-res.jpg" alt="Snapshot of the app" height="600">
